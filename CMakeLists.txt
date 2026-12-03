@@ -34,6 +34,8 @@ if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
                                                                                                                             add_library(uincampus
                                                                                                                                 src/version.cpp
                                                                                                                                 )
+target_precompile_headers(uincampus PRIVATE <format> <print> <string> <string_view> <vector>)
+target_precompile_headers(uincampus PRIVATE <format> <print> <string> <string_view> <vector>)
 
                                                                                                                                 target_include_directories(uincampus PUBLIC
                                                                                                                                     ${PROJECT_SOURCE_DIR}/include
